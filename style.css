@@ -231,7 +231,7 @@ button.tool.danger { background: var(--peach); border-color: var(--coral); }
   padding: 2px 10px; font-size: 12px; font-weight: 700;
 }
 @media (max-width: 480px) {
-  #briefing-grid { grid-template-columns: 1fr; max-height: 32dvh; }
+  #briefing-grid { grid-template-columns: 1fr; max-height: 18dvh; }
   .brief-cell { min-height: 0; }
   /* 컨트롤 행이 세로로 쌓여 대화 영역을 밀어내지 않게 한 줄 가로 스크롤 */
   #controls .row {
@@ -285,7 +285,7 @@ button.tool.danger { background: var(--peach); border-color: var(--coral); }
   padding: 16px 18px; box-shadow: var(--shadow);
 }
 @media (max-width: 480px) {
-  #conclusion-grid { grid-template-columns: 1fr; max-height: 28dvh; }
+  #conclusion-grid { grid-template-columns: 1fr; max-height: 16dvh; }
   .concl-cell { min-height: 0; }
   .conclusion-card { max-width: 100%; padding: 14px; }
 }
@@ -373,7 +373,11 @@ button.tool:disabled { opacity: .45; cursor: default; }
 }
 .summary-card .reply-btn, .conclusion-card .reply-btn { margin-left: 8px; }
 @media (max-width: 480px) {
-  #agenda-list { max-height: 18dvh; }
+  #agenda-list { max-height: 12dvh; }   
+  /* 모바일: 패널 여백을 줄여 자유토론창(#feed) 확보 */   
+  #briefing, #conclusion, #agendas { padding: 6px 10px; margin: 4px 8px 0; }   
+  #controls-body { max-height: 18dvh; overflow-y: auto; }   
+  #feed { padding: 8px; }
   .agenda-title { font-size: 13px; }
 }
 
