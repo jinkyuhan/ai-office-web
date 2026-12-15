@@ -375,7 +375,8 @@ button.tool:disabled { opacity: .45; cursor: default; }
 @media (max-width: 480px) {
   #agenda-list { max-height: 12dvh; }   
   /* 모바일: 패널 여백을 줄여 자유토론창(#feed) 확보 */   
-  #briefing, #conclusion, #agendas { padding: 6px 10px; margin: 4px 8px 0; }   
+  #briefing-toggle { padding: 6px 12px; } 
+  #conclusion, #agendas { padding: 6px 10px; }   
   #controls-body { max-height: 18dvh; overflow-y: auto; }   
   #feed { padding: 8px; }
   .agenda-title { font-size: 13px; }
